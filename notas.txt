@@ -1,0 +1,3 @@
+instalacion de tailwind 
+
+https://tailwindcss.com/docs/installation/framework-guides/angular
